@@ -44,6 +44,25 @@ Live prices and stock from each store’s site. Several first-choice parts (Spee
 
 Add about A$10–15 shipping per store (LiPos ship as dangerous goods) and A$10–15 for screws, wire and heatshrink if you don’t have spares. Swap-ins if stock changes: Caddx Ratel 2 (Phaser A$49.95) for the camera, CNHL Ministar 650 4S (FPV Faster A$21.49) for batteries, T-Hobby F1404 4600KV (Phaser A$29.95) for motors.
 
+### Single store option: FPV Faster (in stock, 20 Dec 2026)
+
+FPV Faster is the only one of the three that stocks every part. Its only small analog VTX in stock is a heavier 2.5 W unit, so the build gains about 20 g.
+
+| Part | Item | Qty | Price (AUD) |
+| --- | --- | --- | --- |
+| Frame | FlyFishRC Volador VX3 O4 Pro | 1 | 44.49 |
+| AIO FC + ESC | GEPRC TAKER G4 45A 8-bit AIO, 25.5x25.5, 2–6S, 9 g | 1 | 89.99 |
+| Motors | iFlight XING2 1404 4600KV | 4 × 22.99 | 91.96 |
+| Props | Gemfan Hurricane 3020-3, 1.5 mm (set of 4) | 5 × 3.49 | 17.45 |
+| Camera | Caddx Ratel 2 Micro | 1 | 49.49 |
+| VTX | GEPRC MATEN 2.5W VTX PRO (20x20, MMCX, 17 g) | 1 | 117.99 |
+| VTX antenna | iFlight Albatross V2 90 mm RHCP SMA + MMCX to SMA adapter | 1 + 1 | 13.48 |
+| ELRS receiver | RadioMaster RP1 V2 | 1 | 31.99 |
+| Batteries | CNHL Ministar 650 mAh 4S XT30 | 4 × 21.49 | 85.96 |
+| **Total** |  |  | **A$542.80 + one shipping** |
+
+**Better value, two stores:** buy everything from FPV Faster except the VTX. Get the tiny TBS Unify Pro32 Nano from Phaser FPV (A$56.99) and a FlyFishRC Osprey 40 mm U.FL RHCP antenna from FPV Faster (A$16.99). That comes to **A$485.31** across two parcels, and it’s lighter and easier to mount. A 20x20 VTX can’t stack on the 25.5 AIO in the VX3, but the Nano just tapes in.
+
 ## Quote 2: AliExpress (prices shown in AUD, 20 Dec 2026)
 
 Same parts where possible, picked from listings with solid sales and ratings, at the normal price, not the new-shopper price. Shipping and GST are confirmed at checkout. LiPos usually can’t ship from AliExpress to Australia, so batteries come from a local store.
